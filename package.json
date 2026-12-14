@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@getpaseo/plugin": "0.12.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@yboyer/config": "2.1.2",
     "jsdom": "30.1.3",
