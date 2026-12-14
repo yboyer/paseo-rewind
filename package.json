@@ -28,7 +28,7 @@
     "react": "19.1.10",
     "react-dom": "19.1.10",
     "react-native": "0.82.1",
-    "vite-plus": "1.5.1",
+    "vite-plus": "1.10.0",
     "zod": "4.6.7"
   },
   "type": "module"
